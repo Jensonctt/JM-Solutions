@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  /* Primary Colors */
+  --jm-dark-blue: #2E3A8C;
+  --jm-light-blue: #4A5FD9;
+  --jm-navy: #1A2254;
+
+  /* Neutral Colors */
+  --jm-white: #FFFFFF;
+  --jm-light-gray: #F5F7FA;
+  --jm-dark-gray: #4A4A4A;
+  --jm-black: #1A1A1A;
+
+  /* UI Colors */
+  --bg-page: var(--jm-light-gray);
+  --surface: var(--jm-white);
+  --border: #E0E0E0;
+  --text-primary: var(--jm-black);
+  --text-secondary: var(--jm-dark-gray);
+  
+  /* Semantic Colors */
+  --success: #10B981;
+  --danger: #EF4444;
+  --warning: #F59E0B;
+  
+  /* Added semantic colors for charts */
+  --chart-fixed: var(--jm-dark-blue);
+  --chart-variable: var(--jm-light-blue);
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Layout */
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 16px;
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.dark {
+  --jm-white: #1A2254; /* Navy as dark mode surface */
+  --jm-light-gray: #151A3D; /* Darker navy as page background */
+  --jm-dark-gray: #A0ABC0;
+  --jm-black: #F5F7FA;
+  --border: #2A366A;
+  
+  --bg-page: var(--jm-light-gray);
+  --surface: var(--jm-white);
+  --text-primary: var(--jm-black);
+  --text-secondary: var(--jm-dark-gray);
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+}
+
+h1 { font-size: 2rem; font-weight: 700; }
+h2 { font-size: 1.5rem; font-weight: 700; }
+h3 { font-size: 1.25rem; font-weight: 600; }
+
+a {
+  color: var(--jm-dark-blue);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--jm-light-blue);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--jm-dark-gray);
+}
